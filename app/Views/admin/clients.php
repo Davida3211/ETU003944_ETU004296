@@ -1,7 +1,7 @@
 <?= view('layouts/header_admin', ['titre' => $titre]) ?>
 
 <h2 class="nova-page-title">Situation des comptes clients</h2>
-<p class="nova-page-subtitle">Vue d'ensemble de tous les comptes NovaCash.</p>
+<p class="nova-page-subtitle">Vue d'ensemble de tous les comptes FlexyMoney.</p>
 
 <div class="row g-4 mb-2">
     <div class="col-6 col-md-4">

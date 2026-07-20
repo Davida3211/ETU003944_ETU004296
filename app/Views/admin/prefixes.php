@@ -1,7 +1,7 @@
 <?= view('layouts/header_admin', ['titre' => $titre]) ?>
 
 <h2 class="nova-page-title">Configuration des prefixes</h2>
-<p class="nova-page-subtitle">Definissez les prefixes valables pour les numeros de telephone NovaCash.</p>
+<p class="nova-page-subtitle">Definissez les prefixes valables pour les numeros de telephone FlexyMoney.</p>
 
 <div class="row g-4">
     <div class="col-12 col-lg-7">
@@ -60,7 +60,7 @@
             <div class="card-body p-4">
                 <?= form_open('admin/prefixes/ajouter') ?>
                     <div class="mb-3">
-                        <label class="form-label fw-semibold">Prefixe (ex : 020, 040)</label>
+                        <label class="form-label fw-semibold">Prefixe (ex : 069, 070)</label>
                         <input type="text" name="prefixe" class="form-control form-control-lg" maxlength="5" required>
                     </div>
                     <button type="submit" class="btn btn-nova w-100">

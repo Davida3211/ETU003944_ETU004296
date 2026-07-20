@@ -1,4 +1,4 @@
-# NovaCash — Simulation d'un operateur de Mobile Money
+# FlexyMoney — Simulation d'un operateur de Mobile Money
 
 Projet realise avec **PHP / CodeIgniter 4**, base de donnees **SQLite embarquee**, **HTML/CSS/JS** et **Bootstrap 5**.
 
@@ -31,7 +31,7 @@ Projet realise avec **PHP / CodeIgniter 4**, base de donnees **SQLite embarquee*
 - `app/Controllers/Client` — controleurs de l'espace client
 - `app/Controllers/Admin` — controleurs de l'espace operateur
 - `app/Models` — acces aux donnees (prefixes, types d'operation, baremes, clients, transactions)
-- `app/Views` — vues (Bootstrap 5, design NovaCash)
+- `app/Views` — vues (Bootstrap 5, design FlexyMoney)
 - `public/assets` — feuilles de style et scripts
 - `base.sql` — script de creation des tables, vues et donnees de demarrage
 - `Taches.md` — suivi des taches par etudiant a chaque livraison

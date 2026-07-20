@@ -12,7 +12,7 @@
 <nav class="navbar navbar-expand-lg navbar-nova">
     <div class="container">
         <a class="navbar-brand" href="<?= site_url('admin/dashboard') ?>">
-            <i class="bi bi-bank"></i> NovaCash <span class="brand-badge">Operateur</span>
+            <i class="bi bi-bank"></i> FlexyMoney <span class="brand-badge">Operateur</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navAdmin">
             <span class="navbar-toggler-icon"></span>

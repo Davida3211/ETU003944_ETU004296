@@ -16,7 +16,7 @@ class App extends BaseConfig
      *
      * E.g., http://example.com/
      */
-    public string $baseURL = '';
+    public string $baseURL = 'http://localhost:8080/';
 
     /**
      * Allowed Hostnames in the Site URL other than the hostname in the baseURL.
@@ -79,6 +79,7 @@ class App extends BaseConfig
     | and it will be used as: '/\A[<permittedURIChars>]+\z/iu'
     |
     | DO NOT CHANGE THIS UNLESS YOU FULLY UNDERSTAND THE REPERCUSSIONS!!
+    |
     |
     */
     public string $permittedURIChars = 'a-z 0-9~%.:_\-';
@@ -173,10 +174,10 @@ class App extends BaseConfig
      * the HTTP header for the client IP address.
      *
      * Here are some examples:
-     *     [
-     *         '10.0.1.200'     => 'X-Forwarded-For',
-     *         '192.168.5.0/24' => 'X-Real-IP',
-     *     ]
+     *      [
+     *          '10.0.1.200'     => 'X-Forwarded-For',
+     *          '192.168.5.0/24' => 'X-Real-IP',
+     *      ]
      *
      * @var array<string, string>
      */

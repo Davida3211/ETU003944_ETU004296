@@ -23,7 +23,7 @@
 
 <div class="nova-card mt-4">
     <div class="card-header"><i class="bi bi-list-ul"></i> Dernieres operations avec frais</div>
-    <div class="card-body p-0">
+    <div class="card-body">
         <?php if (empty($dernieresOperations)): ?>
             <p class="text-muted p-4 mb-0 text-center">Aucune operation avec frais pour le moment.</p>
         <?php else: ?>

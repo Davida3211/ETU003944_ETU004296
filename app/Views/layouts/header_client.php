@@ -12,7 +12,7 @@
 <nav class="navbar navbar-expand-lg navbar-nova">
     <div class="container">
         <a class="navbar-brand" href="<?= site_url('client/dashboard') ?>">
-            <i class="bi bi-wallet2"></i> NovaCash <span class="brand-badge">Client</span>
+            <i class="bi bi-wallet2"></i> FlexyMoney <span class="brand-badge">Client</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navClient">
             <span class="navbar-toggler-icon"></span>

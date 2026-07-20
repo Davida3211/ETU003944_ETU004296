@@ -15,7 +15,7 @@
             <div class="col-11 col-sm-8 col-md-6 col-lg-4">
                 <div class="nova-auth-card">
                     <div class="text-center mb-4">
-                        <div class="logo-circle" style="width:64px;height:64px;font-size:1.4rem;">NC</div>
+                        <div class="logo-circle" style="width:64px;height:64px;font-size:1.4rem;"></div>
                         <h4 class="fw-bold mb-0">Espace Client</h4>
                         <p class="text-muted small">Entrez votre numero pour continuer</p>
                     </div>
@@ -28,7 +28,7 @@
                         <div class="mb-3">
                             <label class="form-label fw-semibold">Numero de telephone</label>
                             <input type="text" name="telephone" class="form-control form-control-lg" placeholder="Ex: 0201234567" value="<?= esc(old('telephone')) ?>" required autofocus>
-                            <div class="form-text">Prefixes NovaCash valables : 020 et 040</div>
+                            <div class="form-text">Prefixes NovaCash valables : 069 et 070</div>
                         </div>
                         <button type="submit" class="btn btn-nova w-100 btn-lg">
                             <i class="bi bi-box-arrow-in-right"></i> Se connecter
