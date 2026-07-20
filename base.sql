@@ -37,6 +37,55 @@ INSERT INTO prefixes (prefixe, actif) VALUES
 ('040', 1);
 
 -- ---------------------------------------------------------------------
+-- Table : operateurs (pour la logique inter-operateurs)
+-- ---------------------------------------------------------------------
+DROP TABLE IF EXISTS operateurs;
+CREATE TABLE operateurs (
+    id            INTEGER PRIMARY KEY AUTOINCREMENT,
+    nom           TEXT NOT NULL,
+    code          TEXT NOT NULL UNIQUE,
+    actif         INTEGER NOT NULL DEFAULT 1,
+    date_creation TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+INSERT INTO operateurs (nom, code, actif) VALUES
+('NovaCash', 'NC', 1),
+('Orange', 'OR', 1);
+
+-- ---------------------------------------------------------------------
+-- Table : prefixes associes a un operateur
+-- ---------------------------------------------------------------------
+DROP TABLE IF EXISTS operateur_prefixes;
+CREATE TABLE operateur_prefixes (
+    id            INTEGER PRIMARY KEY AUTOINCREMENT,
+    operateur_id  INTEGER NOT NULL REFERENCES operateurs(id) ON DELETE CASCADE,
+    prefixe       TEXT NOT NULL,
+    actif         INTEGER NOT NULL DEFAULT 1,
+    date_creation TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+INSERT INTO operateur_prefixes (operateur_id, prefixe, actif) VALUES
+(1, '020', 1),
+(1, '040', 1),
+(2, '032', 1),
+(2, '033', 1),
+(2, '034', 1),
+(2, '038', 1);
+
+-- ---------------------------------------------------------------------
+-- Table : parametres generaux
+-- ---------------------------------------------------------------------
+DROP TABLE IF EXISTS parametres;
+CREATE TABLE parametres (
+    id            INTEGER PRIMARY KEY AUTOINCREMENT,
+    cle           TEXT NOT NULL UNIQUE,
+    valeur        TEXT NOT NULL
+);
+
+INSERT INTO parametres (cle, valeur) VALUES
+('pourcentage_autre_operateur', '0');
+
+-- ---------------------------------------------------------------------
 -- Table : types d'operations (depot, retrait, transfert)
 -- ---------------------------------------------------------------------
 DROP TABLE IF EXISTS types_operation;
@@ -112,8 +161,21 @@ CREATE TABLE transactions (
     montant                REAL NOT NULL,
     frais                  REAL NOT NULL DEFAULT 0,
     client_contrepartie_id INTEGER REFERENCES clients(id),
+    destinataire_telephone TEXT,
     solde_apres            REAL NOT NULL,
     date_transaction        TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- ---------------------------------------------------------------------
+-- Table : regroupement des destinataires d'un transfert multi
+-- ---------------------------------------------------------------------
+DROP TABLE IF EXISTS transferts_multi;
+CREATE TABLE transferts_multi (
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    transfert_id    INTEGER NOT NULL REFERENCES transactions(id) ON DELETE CASCADE,
+    destinataire_id INTEGER NOT NULL REFERENCES clients(id) ON DELETE CASCADE,
+    montant         REAL NOT NULL,
+    date_creation   TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
 -- ---------------------------------------------------------------------

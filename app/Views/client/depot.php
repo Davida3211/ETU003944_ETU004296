@@ -1,7 +1,7 @@
 <?= view('layouts/header_client', ['titre' => $titre]) ?>
 
 <h2 class="nova-page-title">Effectuer un depot</h2>
-<p class="nova-page-subtitle">Le depot sur votre compte NovaCash est gratuit.</p>
+<p class="nova-page-subtitle">Le dépôt sur votre compte FlexyMoney est gratuit.</p>
 
 <div class="row justify-content-center">
     <div class="col-12 col-md-7 col-lg-5">

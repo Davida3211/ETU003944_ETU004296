@@ -10,15 +10,24 @@
             <div class="stat-value"><?= number_format($totalGains, 0, ',', ' ') ?> Ar</div>
         </div>
     </div>
-    <?php foreach ($gains as $g): ?>
-        <div class="col-6 col-md-4">
-            <div class="nova-stat">
-                <div class="stat-label"><?= esc($g['type_operation']) ?></div>
-                <div class="stat-value"><?= number_format((float) $g['total_frais'], 0, ',', ' ') ?> Ar</div>
-                <div class="small text-muted"><?= (int) $g['nombre_operations'] ?> operation(s)</div>
-            </div>
+    <div class="col-6 col-md-4">
+        <div class="nova-stat">
+            <div class="stat-label">Retraits</div>
+            <div class="stat-value"><?= number_format((float) ($gainsParCategorie['retrait'] ?? 0), 0, ',', ' ') ?> Ar</div>
         </div>
-    <?php endforeach; ?>
+    </div>
+    <div class="col-6 col-md-4">
+        <div class="nova-stat">
+            <div class="stat-label">Transferts vers même opérateur</div>
+            <div class="stat-value"><?= number_format((float) ($gainsParCategorie['transfert_meme_operateur'] ?? 0), 0, ',', ' ') ?> Ar</div>
+        </div>
+    </div>
+    <div class="col-6 col-md-4">
+        <div class="nova-stat">
+            <div class="stat-label">Transferts vers autre opérateur</div>
+            <div class="stat-value"><?= number_format((float) ($gainsParCategorie['transfert_autre_operateur'] ?? 0), 0, ',', ' ') ?> Ar</div>
+        </div>
+    </div>
 </div>
 
 <div class="nova-card mt-4">

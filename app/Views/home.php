@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NovaCash - Mobile Money</title>
+    <title>FlexyMoney - Mobile Money</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" href="<?= base_url('assets/css/style.css') ?>">
@@ -11,11 +11,21 @@
 <body>
 <div class="nova-hero">
     <div class="container">
-        <div class="text-center mb-5">
+        <div class="hero-header text-center mb-5">
             <div class="logo-circle">NC</div>
-            <h1 class="text-white fw-bold">FlexyMoney</h1>
-            <p class="text-white-50 fs-5">Votre argent, en toute simplicité, où que vous soyez.</p>
         </div>
+        
+        <div class="hero-content mb-5">
+            <div class="row g-3 align-items-center">
+                <div class="col-lg-6 col-md-12 mb-3 mb-lg-0">
+                    <h1 class="flexymoney-title">FlexyMoney</h1>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <p class="tagline-highlight">Votre argent, en toute simplicéité, où que vous soyez.</p>
+                </div>
+            </div>
+        </div>
+        
         <div class="row g-4 justify-content-center">
             <div class="col-md-5">
                 <a href="<?= site_url('client/login') ?>" class="choice-card text-center">

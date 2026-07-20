@@ -1,7 +1,7 @@
 <?= view('layouts/header_admin', ['titre' => $titre]) ?>
 
 <h2 class="nova-page-title">Tableau de bord operateur</h2>
-<p class="nova-page-subtitle">Vue d'ensemble de l'activite NovaCash.</p>
+<p class="nova-page-subtitle">Vue d'ensemble de l'activité FlexyMoney.</p>
 
 <div class="row g-4 mb-2">
     <div class="col-6 col-lg-3">

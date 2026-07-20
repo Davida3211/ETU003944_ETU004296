@@ -12,7 +12,7 @@ class TransactionModel extends Model
     protected $useTimestamps = false;
     protected $allowedFields = [
         'client_id', 'type_operation_id', 'montant', 'frais',
-        'client_contrepartie_id', 'solde_apres', 'date_transaction',
+        'client_contrepartie_id', 'destinataire_telephone', 'solde_apres', 'date_transaction',
     ];
 
     /**
@@ -20,7 +20,7 @@ class TransactionModel extends Model
      */
     public function historiqueClient(int $clientId): array
     {
-        return $this->select('transactions.*, types_operation.libelle AS type_libelle, types_operation.code AS type_code, c2.telephone AS contrepartie_telephone')
+        return $this->select('transactions.*, types_operation.libelle AS type_libelle, types_operation.code AS type_code, COALESCE(c2.telephone, transactions.destinataire_telephone) AS contrepartie_telephone')
             ->join('types_operation', 'types_operation.id = transactions.type_operation_id')
             ->join('clients c2', 'c2.id = transactions.client_contrepartie_id', 'left')
             ->where('transactions.client_id', $clientId)

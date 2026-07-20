@@ -28,7 +28,7 @@ class AuthController extends BaseController
         $prefixeModel = new PrefixeModel();
 
         if (! $prefixeModel->telephoneValide($telephone)) {
-            return redirect()->back()->withInput()->with('erreur', 'Ce numero ne correspond a aucun prefixe NovaCash valable.');
+            return redirect()->back()->withInput()->with('erreur', 'Ce numero ne correspond a aucun prefixe FlexyMoney valable.');
         }
 
         $clientModel = new ClientModel();
@@ -39,7 +39,7 @@ class AuthController extends BaseController
             'client_telephone' => $client['telephone'],
         ]);
 
-        return redirect()->to('/client/dashboard')->with('succes', 'Bienvenue sur NovaCash, ' . $client['telephone'] . ' !');
+        return redirect()->to('/client/dashboard')->with('succes', 'Bienvenue sur FlexyMoney, ' . $client['telephone'] . ' !');
     }
 
     public function deconnexion()

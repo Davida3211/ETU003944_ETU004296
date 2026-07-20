@@ -48,6 +48,21 @@ $routes->group('admin', static function (RouteCollection $routes) {
         $routes->post('prefixes/modifier/(:num)', 'Admin\PrefixeController::modifier/$1');
         $routes->get('prefixes/supprimer/(:num)', 'Admin\PrefixeController::supprimer/$1');
 
+        // Gestion des operateurs et prefixes
+        $routes->get('operateurs', 'Admin\OperateurController::index');
+        $routes->post('operateurs/ajouter', 'Admin\OperateurController::ajouterOperateur');
+        $routes->post('operateurs/modifier/(:num)', 'Admin\OperateurController::modifierOperateur/$1');
+        $routes->post('operateurs/prefixes/ajouter', 'Admin\OperateurController::ajouterPrefixe');
+        $routes->post('operateurs/prefixes/modifier/(:num)', 'Admin\OperateurController::modifierPrefixe/$1');
+        $routes->get('operateurs/prefixes/supprimer/(:num)', 'Admin\OperateurController::supprimerPrefixe/$1');
+
+        // Commission inter-operateurs
+        $routes->get('commissions', 'Admin\CommissionController::index');
+        $routes->post('commissions/enregistrer', 'Admin\CommissionController::enregistrer');
+
+        // Montants totals a envoyer
+        $routes->get('montants', 'Admin\MontantTotalController::index');
+
         // Types d'operations et baremes de frais
         $routes->get('operations', 'Admin\OperationController::index');
         $routes->get('operations/(:num)', 'Admin\OperationController::voir/$1');

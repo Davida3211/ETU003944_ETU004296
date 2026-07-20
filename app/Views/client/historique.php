@@ -25,7 +25,7 @@
                             <tr>
                                 <td><?= date('d/m/Y H:i', strtotime($op['date_transaction'])) ?></td>
                                 <td><span class="badge badge-<?= esc($op['type_code']) ?>"><?= esc($op['type_libelle']) ?></span></td>
-                                <td><?= $op['contrepartie_telephone'] ? esc($op['contrepartie_telephone']) : '&mdash;' ?></td>
+                                <td><?= !empty($op['contrepartie_telephone']) ? esc($op['contrepartie_telephone']) : '&mdash;' ?></td>
                                 <td><?= number_format((float) $op['montant'], 0, ',', ' ') ?> Ar</td>
                                 <td><?= number_format((float) $op['frais'], 0, ',', ' ') ?> Ar</td>
                                 <td><?= number_format((float) $op['solde_apres'], 0, ',', ' ') ?> Ar</td>

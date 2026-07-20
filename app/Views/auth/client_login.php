@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Connexion Client - NovaCash</title>
+    <title>Connexion Client - FlexyMoney</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" href="<?= base_url('assets/css/style.css') ?>">
@@ -28,7 +28,7 @@
                         <div class="mb-3">
                             <label class="form-label fw-semibold">Numero de telephone</label>
                             <input type="text" name="telephone" class="form-control form-control-lg" placeholder="Ex: 0201234567" value="<?= esc(old('telephone')) ?>" required autofocus>
-                            <div class="form-text">Prefixes NovaCash valables : 069 et 070</div>
+                            <div class="form-text">Prefixes FlexyMoney valables : 069 et 070</div>
                         </div>
                         <button type="submit" class="btn btn-nova w-100 btn-lg">
                             <i class="bi bi-box-arrow-in-right"></i> Se connecter

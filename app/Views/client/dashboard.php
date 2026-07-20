@@ -1,7 +1,7 @@
 <?= view('layouts/header_client', ['titre' => $titre]) ?>
 
 <h2 class="nova-page-title">Bonjour, <?= esc($client['telephone']) ?></h2>
-<p class="nova-page-subtitle">Voici un apercu de votre compte NovaCash.</p>
+<p class="nova-page-subtitle">Voici un aperçu de votre compte FlexyMoney.</p>
 
 <div class="row g-4">
     <div class="col-12 col-lg-5">
