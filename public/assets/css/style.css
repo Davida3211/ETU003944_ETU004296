@@ -1,0 +1,308 @@
+:root {
+    --nova-primary: #4338CA;
+    --nova-primary-dark: #312E81;
+    --nova-primary-light: #6366F1;
+    --nova-accent: #F59E0B;
+    --nova-accent-dark: #B45309;
+    --nova-success: #059669;
+    --nova-danger: #DC2626;
+    --nova-bg: #F5F6FB;
+    --nova-card-radius: 16px;
+    --nova-shadow: 0 4px 20px rgba(49, 46, 129, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    background-color: var(--nova-bg);
+    font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #1F2333;
+    min-height: 100vh;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-nova {
+    background: linear-gradient(120deg, var(--nova-primary-dark), var(--nova-primary));
+    box-shadow: var(--nova-shadow);
+}
+
+.navbar-nova .navbar-brand {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #fff !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-nova .navbar-brand .brand-badge {
+    background: var(--nova-accent);
+    color: #1F2333;
+    font-weight: 900;
+    border-radius: 8px;
+    padding: 2px 8px;
+    font-size: 0.85rem;
+}
+
+.navbar-nova .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 500;
+}
+
+.navbar-nova .nav-link:hover,
+.navbar-nova .nav-link.active {
+    color: #fff !important;
+}
+
+.navbar-nova .nav-link.active {
+    border-bottom: 2px solid var(--nova-accent);
+}
+
+/* ---------- Layout helpers ---------- */
+.nova-main {
+    padding: 32px 0 64px;
+    min-height: calc(100vh - 130px);
+}
+
+.nova-page-title {
+    font-weight: 800;
+    color: var(--nova-primary-dark);
+    margin-bottom: 4px;
+}
+
+.nova-page-subtitle {
+    color: #6B7280;
+    margin-bottom: 28px;
+}
+
+/* ---------- Cards ---------- */
+.nova-card {
+    background: #fff;
+    border: none;
+    border-radius: var(--nova-card-radius);
+    box-shadow: var(--nova-shadow);
+}
+
+.nova-card .card-header {
+    background: transparent;
+    border-bottom: 1px solid #EEF0F7;
+    font-weight: 700;
+    color: var(--nova-primary-dark);
+    border-radius: var(--nova-card-radius) var(--nova-card-radius) 0 0 !important;
+}
+
+/* ---------- Balance hero ---------- */
+.nova-balance-card {
+    background: linear-gradient(135deg, var(--nova-primary-dark), var(--nova-primary) 60%, var(--nova-primary-light));
+    color: #fff;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 10px 30px rgba(67, 56, 202, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.nova-balance-card::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 220px;
+    height: 220px;
+    background: rgba(245, 158, 11, 0.18);
+    border-radius: 50%;
+}
+
+.nova-balance-label {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    opacity: 0.85;
+}
+
+.nova-balance-amount {
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin: 6px 0 0;
+}
+
+/* ---------- Action tiles ---------- */
+.nova-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 26px 12px;
+    border-radius: var(--nova-card-radius);
+    background: #fff;
+    box-shadow: var(--nova-shadow);
+    text-decoration: none;
+    color: var(--nova-primary-dark);
+    font-weight: 700;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nova-action:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(67, 56, 202, 0.18);
+    color: var(--nova-primary-dark);
+}
+
+.nova-action-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.bg-icon-depot   { background: var(--nova-success); }
+.bg-icon-retrait { background: var(--nova-danger); }
+.bg-icon-transfert { background: var(--nova-primary); }
+.bg-icon-histo   { background: var(--nova-accent-dark); }
+
+/* ---------- Buttons ---------- */
+.btn-nova {
+    background: var(--nova-primary);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 10px;
+}
+
+.btn-nova:hover { background: var(--nova-primary-dark); color: #fff; }
+
+.btn-nova-accent {
+    background: var(--nova-accent);
+    border: none;
+    color: #1F2333;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+.btn-nova-accent:hover { background: var(--nova-accent-dark); color: #fff; }
+
+.btn-outline-nova {
+    border: 1.5px solid var(--nova-primary);
+    color: var(--nova-primary);
+    font-weight: 600;
+    border-radius: 10px;
+    background: transparent;
+}
+
+.btn-outline-nova:hover {
+    background: var(--nova-primary);
+    color: #fff;
+}
+
+/* ---------- Tables ---------- */
+.table-nova thead {
+    background: var(--nova-primary-dark);
+    color: #fff;
+}
+
+.table-nova thead th {
+    border: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table-nova td {
+    vertical-align: middle;
+}
+
+.badge-depot { background: #D1FAE5; color: var(--nova-success); }
+.badge-retrait { background: #FEE2E2; color: var(--nova-danger); }
+.badge-transfert { background: #E0E7FF; color: var(--nova-primary); }
+
+/* ---------- Auth / landing ---------- */
+.nova-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at top left, var(--nova-primary-light), var(--nova-primary-dark) 70%);
+}
+
+.nova-hero .logo-circle {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: var(--nova-accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--nova-primary-dark);
+    margin: 0 auto 20px;
+}
+
+.nova-auth-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    padding: 40px;
+}
+
+.choice-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 18px;
+    padding: 32px;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    display: block;
+    height: 100%;
+}
+
+.choice-card:hover {
+    background: rgba(255,255,255,0.16);
+    color: #fff;
+    transform: translateY(-4px);
+}
+
+.choice-card .choice-icon {
+    font-size: 2.2rem;
+    color: var(--nova-accent);
+    margin-bottom: 12px;
+}
+
+/* ---------- Misc ---------- */
+.nova-stat {
+    border-radius: var(--nova-card-radius);
+    background: #fff;
+    box-shadow: var(--nova-shadow);
+    padding: 22px;
+}
+
+.nova-stat .stat-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--nova-primary-dark);
+}
+
+.nova-stat .stat-label {
+    color: #6B7280;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-nova {
+    text-align: center;
+    padding: 18px 0;
+    color: #9CA3AF;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 576px) {
+    .nova-balance-amount { font-size: 1.8rem; }
+    .nova-auth-card { padding: 26px; }
+}
